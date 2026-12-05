@@ -46,11 +46,11 @@ A RustDesk fork built on the tailcat transport: scan a QR code and connect, zero
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Adding CUDA DFlash2 Support for Qwen4 in Strata on an RTX 4090 D](https://blog.ferstar.org/en/posts/cuda-dflash2-qwen4-strata/)
 - [Strata 0.2.7.1 on GB10 Benchmark and SPEC_COST Ablation](https://blog.ferstar.org/en/posts/strata-gb10-sm121-benchmark-optimization/)
 - [RTX 4090 D Tensor Unlock: What Can Quantized MoE Inference Gain?](https://blog.ferstar.org/en/posts/tensor-unlock-quantized-moe/)
 - [RTX 4090 D Unlock Measurements: Doubled Tensor Throughput and a Strata Retest](https://blog.ferstar.org/en/posts/rtx4090d-gpu-unlock-strata-benchmark/)
 - [Driving an Electron Desktop App Through UIA: A Windows-MCP Field Test](https://blog.ferstar.org/en/posts/ai-agent-drives-electron-app-windows-mcp-uia/)
-- [I Rebuilt RustDesk with tailcat for Scan-to-Connect Remote Desktop](https://blog.ferstar.org/en/posts/yet-another-remote-desktop-application-sealdesk/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Linux & systems
