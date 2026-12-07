@@ -46,11 +46,11 @@ A RustDesk fork built on the tailcat transport: scan a QR code and connect, zero
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Compressing Strata NVMe L3 KV Cache with a Static OpenZL Profile](https://blog.ferstar.org/en/posts/strata-nvme-l3-openzl-profile/)
+- [Building an NVMe L3 KV Cache for Strata on a Single RTX 4090 D](https://blog.ferstar.org/en/posts/strata-nvme-l3-kv-cache/)
 - [Benchmarking Hibana Against Basalt on DGX Spark](https://blog.ferstar.org/en/posts/dgx-spark-hibana-vs-basalt/)
 - [Moving Qwen4-35B-A3B from Strata to Basalt NVFP4 on DGX Spark](https://blog.ferstar.org/en/posts/dgx-spark-basalt-nvfp4-qwen4/)
 - [Benchmarking Strata, DFlash2, and Inkling on DGX Spark](https://blog.ferstar.org/en/posts/dgx-spark-strata-inference/)
-- [Adding CUDA DFlash2 Support for Qwen4 in Strata on an RTX 4090 D](https://blog.ferstar.org/en/posts/cuda-dflash2-qwen4-strata/)
-- [Strata 0.2.7.1 on GB10 Benchmark and SPEC_COST Ablation](https://blog.ferstar.org/en/posts/strata-gb10-sm121-benchmark-optimization/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Linux & systems
