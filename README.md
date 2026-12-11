@@ -46,11 +46,11 @@ A RustDesk fork built on the tailcat transport: scan a QR code and connect, zero
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Switching to GSQ-RCO IQ3_XXS With BF16 Vision on a Single RTX 4090 D](https://blog.ferstar.org/en/posts/rtx4090d-qwen4-gsq-rco-iq3-xxs-vision/)
+- [Turning a Cheap Lenovo ThinkSmart View Into a Native Go Desktop Hub](https://blog.ferstar.org/en/posts/thinksmart-view-go-desktop-hub/)
+- [Running Qwen4 UD-IQ3_S on a Single RTX 4090 D as a Zero-Cost Coding Worker](https://blog.ferstar.org/en/posts/rtx4090d-qwen4-ud-iq3-s-coding-worker/)
 - [Goodbye Sessions, Hello Bots](https://blog.ferstar.org/en/posts/goodbye-sessions-hello-bots/)
 - [Compressing Strata NVMe L3 KV Cache with a Static OpenZL Profile](https://blog.ferstar.org/en/posts/strata-nvme-l3-openzl-profile/)
-- [Building an NVMe L3 KV Cache for Strata on a Single RTX 4090 D](https://blog.ferstar.org/en/posts/strata-nvme-l3-kv-cache/)
-- [Benchmarking Hibana Against Basalt on DGX Spark](https://blog.ferstar.org/en/posts/dgx-spark-hibana-vs-basalt/)
-- [Moving Qwen4-35B-A3B from Strata to Basalt NVFP4 on DGX Spark](https://blog.ferstar.org/en/posts/dgx-spark-basalt-nvfp4-qwen4/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Linux & systems
