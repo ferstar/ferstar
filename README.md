@@ -46,11 +46,11 @@ A RustDesk fork built on the tailcat transport: scan a QR code and connect, zero
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Switching to BF16 PLE on RTX 4090 D and Benchmarking pi vs OpenCode](https://blog.ferstar.org/en/posts/rtx4090d-bf16-ple-pi-vs-opencode/)
+- [Benchmarking Base vs Swift Qwen4-35B-A3B and DFlash2 vs Built-In MTP](https://blog.ferstar.org/en/posts/qwen4-base-vs-swift-pk/)
+- [Pushing 3-Slot Strata Throughput From 340 to 527 tok/s on a Single RTX 4090 D](https://blog.ferstar.org/en/posts/rtx4090d-strata-340-to-527/)
 - [Switching to GSQ-RCO IQ3_XXS With BF16 Vision on a Single RTX 4090 D](https://blog.ferstar.org/en/posts/rtx4090d-qwen4-gsq-rco-iq3-xxs-vision/)
 - [Turning a Cheap Lenovo ThinkSmart View Into a Native Go Desktop Hub](https://blog.ferstar.org/en/posts/thinksmart-view-go-desktop-hub/)
-- [Running Qwen4 UD-IQ3_S on a Single RTX 4090 D as a Zero-Cost Coding Worker](https://blog.ferstar.org/en/posts/rtx4090d-qwen4-ud-iq3-s-coding-worker/)
-- [Goodbye Sessions, Hello Bots](https://blog.ferstar.org/en/posts/goodbye-sessions-hello-bots/)
-- [Compressing Strata NVMe L3 KV Cache with a Static OpenZL Profile](https://blog.ferstar.org/en/posts/strata-nvme-l3-openzl-profile/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Linux & systems
