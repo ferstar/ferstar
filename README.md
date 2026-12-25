@@ -46,7 +46,7 @@ A RustDesk fork built on the tailcat transport: scan a QR code and connect, zero
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Rewriting Agent web_fetch With a 40 KB Static GBDT in Pure Go](https://blog.ferstar.org/en/posts/go-40kb-static-gbdt-web-fetch/)
+- [Building Trio Pith, a Web Content Extractor with a 40 KB Static GBDT in Pure Go](https://blog.ferstar.org/en/posts/go-40kb-static-gbdt-web-fetch/)
 - [After Handing Everything Over to Bots](https://blog.ferstar.org/en/posts/after-goodbye-sessions-hello-bots/)
 - [Giving a Small Local Model High Thinking Effort Is Asking for Trouble](https://blog.ferstar.org/en/posts/small-model-high-thinking/)
 - [Switching to BF16 PLE on RTX 4090 D and Benchmarking pi vs OpenCode](https://blog.ferstar.org/en/posts/rtx4090d-bf16-ple-pi-vs-opencode/)
